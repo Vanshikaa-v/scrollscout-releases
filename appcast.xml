@@ -4,54 +4,41 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>ScrollScout</title>
     <item>
-      <title>ScrollScout 1.2.1</title>
-      <pubDate>Sun, 01 Nov 2026 21:47:31 +0000</pubDate>
-      <sparkle:version>13</sparkle:version>
-      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <title>ScrollScout 1.2.2</title>
+      <pubDate>Sat, 12 Dec 2026 19:52:42 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[Drafts (replaces Pads)
-- Type a Reel idea and Drafts checks it against your library: the Reels that already cover it, in the creators' own words, and the angles nobody has covered yet.
-- Start a draft from any angle: Hook, Middle, Proof and Close, with a flag on any line that's close to something a creator said, and what worked in the Reels it draws on.
-- Angles are written on your Mac by Apple Intelligence, or by Claude if you've chosen it for the Companion.
-- Share a draft straight to your phone, Notes or Messages, as a script to film from.
-- Each draft keeps a status: Draft, Ready to film, Posted. Paste the posted Reel's link and the draft shows how it did against the creator's usual.
+      <description sparkle:format="plain-text"><![CDATA[Reel view
+- On a creator's page, a Reel from their latest posts now opens in ScrollScout and plays in Instagram's own player, as tall as your window allows.
+- Their other latest Reels sit as thumbnails down the left, with the one playing outlined. Click one to play it here.
+- Ask on this Reel fills the right side, under the Reel's caption, its date and its comment count.
+- Watching reads nothing. Ask about a Reel that isn't read yet and it plays again from the start while ScrollScout reads it; the answer comes when it ends. A Reel you've already read answers at once.
+- Pause or skip it while it's being read and that play isn't kept. Ask again to read it from the start, or it plays once more in the corner player after you leave the Reel view. Leaving the Reel, closing or minimizing the window, or ⌘Q stops the read too, and nothing of it is kept.
+- Reels waiting to play in full in the corner hold while you're in the Reel view and go on when you leave.
+- Answers about one Reel read that whole Reel, its hook first. Its likes and comments come in only when you ask how it did or to compare.
 
-Clearer words, fuller window
-- One plain name for each thing across the app: Home and projects, Track (was Watch), a creator's page, Patterns.
-- What's new shows one count everywhere, and Read plays the new Reels for you in your Instagram window, so they land read.
-- Pages fill your window, full screen included.
-- A clearer project switcher: each project's badge, the creators it tracks and what's new in it.
-- Small fixes: readable matches in Drafts, project badges in dark mode.
+iCloud backup
+- Settings → iCloud has Turn On iCloud Backup. It's optional and uses the Apple Account you're signed in to on your Mac.
+- With it on, your projects (brands, notes, the creators you track, pads and drafts) and your Reel ideas are backed up to your own iCloud a minute after you change them. Back Up Now does it at once.
+- On a new Mac, turn it on and restore them. Reels, their frames and sound stay on the Mac they were scrolled on.
+- Turn it off to stop backups. Delete iCloud Backup deletes it.
 
-Live from Meta (off until you turn it on in Settings → Privacy)
-- A creator's page now shows their latest Instagram posts: covers, captions, likes and comments, in a row or a grid, with Show more for older posts.
-- New posts get a New badge on the creator and in the sidebar. Scroll their Reels opens their Reels in your Instagram window, ready to record.
-- It needs an access token from your own Meta developer app, kept only in your Keychain. Every request is listed in Settings → Privacy → Network activity, and no video is ever downloaded.
+Quit keeps ScrollScout in the menu bar
+- ⌘Q now closes ScrollScout's windows and leaves it in the menu bar, so a scroll you're recording and your shortcuts keep working. Open ScrollScout in the menu bar brings the window back.
+- Quit ScrollScout Completely (⌥⌘Q, in the ScrollScout menu or the menu bar) ends it. If you're recording, it asks first and saves the scroll.
+- The menu bar icon shows the recording dot during a full play or a Reel view read too, not only during a scroll.
 
-Reels to make next
-- Home and each tracked creator's page suggest Reels for you to make, from the patterns in the Reels you've read and the creators' latest posts. They're written on your Mac by Apple Intelligence, or by Claude if you've chosen it for the Companion.
-- Each idea shows the Reels and posts it came from, and the exact words it borrows. Anything that goes further than its sources is marked in amber.
-
-Play a Reel on its page
-- Press Play on a Reel's frame and the whole Reel plays right there, with sound, in Instagram's own player. Nothing is downloaded or kept, each play is listed in Network activity, and you can turn it off in Settings → Privacy.
-
-Whole transcripts
-- Every Reel you mark now gets its whole transcript. After you stop a scroll, ScrollScout plays each marked Reel once, out loud, in a small panel of its own with Instagram's own player, records it to the end, and moves on.
-- The panel records only its own corner of the screen, with every other app left out. If a Reel won't play there, ScrollScout uses your Instagram window instead, and asks before it ever opens Chrome by itself. Settings → Privacy can send every full play to your Instagram window.
-- Reels → Add by link (⇧⌘L) transcribes Reels you haven't scrolled past. Watch the rest does it for a Reel you only saw briefly.
-- A bar at the bottom of the window shows what's playing, with Pause and Cancel. It never runs while you're recording.
+Clearer screens
+- Grey buttons, fields and chips show their edge in light and dark mode, so Start a scroll no longer fades into the sidebar.
+- Where you are now reads as plain text beside Back and Forward.
 
 Also
-- A Reel passed inside one swipe no longer gets the next Reel's creator.
-- One stuck frame no longer holds up reading every Reel after it.
-- Starting or stopping a scroll with ⌥⌘S or from the menu bar now shows a Recording badge, then Scroll saved.
-- An idea link (scrollscout://) asks before checking the idea, like the other links.
-- Open on Instagram and Copy Link give the Reel's plain address, without Instagram's share tracker.
-- Tighter checks on every address sent to Chrome and on everything Meta sends back, from a security review.]]></description>
-      <enclosure url="https://github.com/Vanshikaa-v/scrollscout-releases/releases/download/v1.2.1/ScrollScout-1.2.1.dmg" type="application/octet-stream" sparkle:edSignature="QL2lOkkNXW1TyCuqpOBrsMGROtGM+5DmdQb7UxyslUw97pJQhAZtV1cZxjoGwaWf/NSmWYQQI7tYtvKadW9UDw==" length="13626090"></enclosure>
+- Reading Reels no longer stalls while ScrollScout's window is covered by another app. While it reads, your Mac stays awake, on battery too.]]></description>
+      <enclosure url="https://github.com/Vanshikaa-v/scrollscout-releases/releases/download/v1.2.2/ScrollScout-1.2.2.dmg" type="application/octet-stream" sparkle:edSignature="w3xPyPeFxr0HomGh0sYHJ5ksg+jc5tNMx82sPBwT8GJJXnr8fYnwZMOIl6cJPdegsahAnmLg19Mq7zlBqY4JBA==" length="13748608"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 2xYheSCM+atbu852zziKcnzk6gbkFONWfuTVaQi91CFw/ETt3tDEu8k+NtM+9cV0LRT0dbLulmWuBjDovlbBBA==
-length: 4846
+edSignature: grWjPAs3saauvAj/Ps1fCZq2ZdbJrZLxrwtoEJoxho43G70P7axwQIM981qnGsmKBMpZLKT/jZPZpMcVpfo0Bg==
+length: 3578
 -->
